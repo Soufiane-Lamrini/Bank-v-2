@@ -1,0 +1,3 @@
+﻿  Projet 2.cpp
+C:\Users\lmrin\Desktop\Courses 7\Projet 2\Projet 2.cpp(36,28): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  Projet 2.vcxproj -> C:\Users\lmrin\Desktop\Courses 7\Projet 2\x64\Debug\Projet 2.exe
